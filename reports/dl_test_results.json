@@ -1,0 +1,7 @@
+{
+    "model": "1d_cnn",
+    "accuracy": 0.46875,
+    "balanced_accuracy": 0.6549475592158519,
+    "macro_f1": 0.4992927611046022,
+    "validation_macro_f1": 0.7673469205907897
+}

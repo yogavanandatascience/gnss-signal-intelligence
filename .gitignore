@@ -22,3 +22,38 @@ models/*
 
 # Credentials
 .env
+
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Datasets
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Model binaries
+models/*.joblib
+models/*.pt
+
+# Archives
+*.tar.gz
